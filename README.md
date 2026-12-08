@@ -1,41 +1,29 @@
 # Gilberto Júnior de Queiroz
 
-**Analista de TI | Infraestrutura e Virtualização | Proxmox VE | Linux | Cloud Support (em evolução)**
+**Analista de TI | Microsoft 365, identidades e acessos | Infraestrutura | Estudando Segurança da Informação (IAM)**
 
-Analista de TI e estudante de Ciência da Computação. Atuo na sustentação de infraestrutura corporativa, com foco em servidores, virtualização, redes e resolução de incidentes em ambientes de produção.
+Cuido da infraestrutura de uma empresa de logística junto com um colega: contas e acessos do Microsoft 365, virtualização, backups e SQL Server. Estudo Ciência da Computação e direciono a carreira para segurança da informação, com foco em identidades e acessos.
 
-## Experiência prática
+## O que faço no trabalho
 
-- **Proxmox VE:** administração operacional e troubleshooting de máquinas virtuais em cluster de três nós.
-- **Servidores:** sustentação de ambientes Windows e Linux e diagnóstico de incidentes em serviços corporativos.
-- **Redes:** análise de conectividade TCP/IP e troubleshooting com MikroTik.
-- **Microsoft 365:** administração de usuários, licenças, grupos e permissões.
-- **Automação:** uso de PowerShell em rotinas de diagnóstico e administração.
-- **Aplicações:** sustentação de serviços com Docker, Python/Streamlit e Apache Airflow.
-- **Dados:** consultas T-SQL no SQL Server para análises e suporte às operações.
+- **Identidades e acessos:** contas, licenças, grupos e permissões do Microsoft 365 para 115 usuários.
+- **Virtualização e backup:** cluster Proxmox VE de três nós com HA e Proxmox Backup Server.
+- **Servidores:** Windows Server, com rotinas de administração em PowerShell.
+- **Dados:** consultas T-SQL no SQL Server para investigar e corrigir dados.
+- **Redes:** diagnóstico de conectividade TCP/IP e MikroTik.
+- **Aplicações:** sustentação de serviços em Docker, Python/Streamlit e Apache Airflow.
 
-## Tecnologias
+## Laboratórios
 
-| Área | Ferramentas e conhecimentos |
-| --- | --- |
-| Infraestrutura e virtualização | Proxmox VE, Windows, Linux |
-| Redes | TCP/IP, MikroTik |
-| Administração corporativa | Microsoft 365 |
-| Automação e aplicações | PowerShell, Python, Docker, Apache Airflow |
-| Banco de dados | SQL Server, T-SQL |
-| Versionamento | Git e GitHub |
+| Laboratório | O que pratica | Situação |
+| --- | --- | --- |
+| [linux-admin-lab](https://github.com/Gil-Queiroz/linux-admin-lab) | Administração e proteção de servidores Linux, scripts Bash e backup com restauração | Em andamento, entrega prevista para 10/01/2027 |
 
-## Em desenvolvimento
+Publico apenas ambientes de estudo. Nenhuma credencial ou informação interna de empresa entra aqui.
 
-Estou aprofundando meus conhecimentos em administração Linux, Bash, redes, Cloud Computing, automação de infraestrutura e segurança da informação. Meu objetivo é evoluir para posições de **Cloud Support, Infraestrutura Cloud e DevOps**.
+## Estudando agora
 
-## Portfólio prático
-
-Estou construindo laboratórios próprios, com documentação dos objetivos, comandos utilizados, testes, resultados e aprendizados.
-
-**Primeiro laboratório em preparação:** `linux-admin-lab` — administração de Linux, usuários, permissões, processos, serviços, logs e troubleshooting.
-
-> Os laboratórios serão realizados em ambientes de estudo. Não publicarei credenciais nem informações internas de ambientes corporativos.
+Administração Linux, redes, Active Directory e análise de logs de segurança.
 
 ## Contato
 
