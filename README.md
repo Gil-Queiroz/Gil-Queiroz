@@ -2,7 +2,7 @@
 
 **Analista de TI | Microsoft 365, identidades e acessos | Infraestrutura | Estudando Segurança da Informação (IAM)**
 
-Cuido da infraestrutura de uma empresa de logística junto com um colega: contas e acessos do Microsoft 365, virtualização, backups e SQL Server. Estudo Ciência da Computação e direciono a carreira para segurança da informação, com foco em identidades e acessos.
+Cuido da infraestrutura de uma empresa de logística: contas e acessos do Microsoft 365, virtualização, backups e SQL Server. Estudo Ciência da Computação e direciono a carreira para segurança da informação, com foco em identidades e acessos.
 
 ## O que faço no trabalho
 
